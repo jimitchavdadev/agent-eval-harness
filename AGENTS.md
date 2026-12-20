@@ -17,3 +17,4 @@ When opening this repository in a new session:
 - `metamorphic-testing`
 - `python-testing-patterns`
 - `e2e-testing-patterns`
+- `technical-writing`
