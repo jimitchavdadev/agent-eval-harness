@@ -8,6 +8,14 @@
       "source": "github/awesome-copilot",
       "sourceType": "github"
     },
+    "e2e-testing-patterns": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "4cbd1f5464140eceee76fb75df11e3a30a4d6b3386bfc51af062688aaa425d92",
+      "installMode": "copy",
+      "skillPath": "plugins/developer-essentials/skills/e2e-testing-patterns/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
     "eval-driven-dev": {
       "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
       "computedHash": "7638f4dd7ec07ab9f6d04063c1d12aefe5bc11429fb8708acfe6385708b73564",

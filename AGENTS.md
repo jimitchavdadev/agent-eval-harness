@@ -16,3 +16,4 @@ When opening this repository in a new session:
 - `eval-driven-dev`
 - `metamorphic-testing`
 - `python-testing-patterns`
+- `e2e-testing-patterns`
