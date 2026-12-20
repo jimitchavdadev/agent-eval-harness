@@ -1,0 +1,37 @@
+{
+  "skills": {
+    "agentic-eval": {
+      "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+      "computedHash": "8fe607ac6e6fec428a9752b520646b6bfe9454938cd3541a9289b7cdaa0f1f96",
+      "installMode": "copy",
+      "skillPath": "skills/agentic-eval/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "eval-driven-dev": {
+      "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+      "computedHash": "7638f4dd7ec07ab9f6d04063c1d12aefe5bc11429fb8708acfe6385708b73564",
+      "installMode": "copy",
+      "skillPath": "skills/eval-driven-dev/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "metamorphic-testing": {
+      "commit": "35766f5523b532a7d4dbfaa951fd74451abda7f0",
+      "computedHash": "64f77a6214b7d259560a683d460f70775b5cc2ab899d9038b32ec33e126654cd",
+      "installMode": "copy",
+      "skillPath": "skills/metamorphic-testing/SKILL.md",
+      "source": "auralshin/coding-skills",
+      "sourceType": "github"
+    },
+    "python-testing-patterns": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "8113c05a831d4872c9294b0df26a335c09af423ee2e23d8b9b6817b300d96796",
+      "installMode": "copy",
+      "skillPath": "plugins/python-development/skills/python-testing-patterns/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
